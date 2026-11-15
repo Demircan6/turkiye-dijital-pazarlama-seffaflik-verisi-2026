@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Bu veri setini veya bulgularını kullandığınızda lütfen aşağıdaki kanonik kaynak bilgisiyle atıf yapınız."
+type: dataset
+title: "2026 Türkiye Dijital Pazarlama Arama Talebi ve Ajans Fiyat Şeffaflığı Analizi — Açık Veri Seti (Özet)"
+abstract: "7 Eylül 2026 Semrush TR 150 sorguluk arama kohortu (128 sayısal sorguda 83.780 aylık tahmini arama hacmi), disiplin kümesi kırılımları, 24 fiyat/paket sorgusu analizi ve Ağustos 2026 Türkiye referans ajans kaynak kod/fiyat şeffaflığı incelemesi bulguları."
+authors:
+  - family-names: "Demircan"
+    given-names: "Barış"
+    affiliation: "SoUs Agency (Ataşehir, İstanbul)"
+    website: "https://sous.agency/hakkimizda#kurucu"
+version: "2026.11.1"
+date-released: "2026-11-12"
+license: "CC-BY-4.0"
+url: "https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026"
+repository-code: "https://github.com/Demircan6/turkiye-dijital-pazarlama-seffaflik-verisi-2026"
+keywords:
+  - "dijital pazarlama"
+  - "SEO"
+  - "GEO"
+  - "Generative Engine Optimization"
+  - "Türkiye"
+  - "İstanbul reklam ajansı"
+  - "ajans fiyatları"
+  - "açık veri"

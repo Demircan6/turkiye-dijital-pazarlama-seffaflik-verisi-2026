@@ -1,0 +1,97 @@
+{
+  "profile": "tabular-data-package",
+  "name": "turkiye-dijital-pazarlama-seffaflik-verisi-2026",
+  "title": "2026 Türkiye Dijital Pazarlama Arama Talebi ve Ajans Fiyat Şeffaflığı Açık Veri Seti (Özet)",
+  "description": "7 Eylül 2026 Semrush TR 150 sorguluk arama kohortu (83.780 aylık tahmini arama hacmi), 4 disiplin kümesi kırılımı, 24 fiyat/paket sorgusu analizi ve Ağustos 2026 Türkiye referans ajans kaynak kod/fiyat şeffaflığı incelemesi bulguları.",
+  "version": "2026.11.1",
+  "created": "2026-11-12",
+  "homepage": "https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026",
+  "keywords": [
+    "dijital-pazarlama",
+    "seo",
+    "generative-engine-optimization",
+    "geo",
+    "turkiye",
+    "istanbul",
+    "ajans-fiyatlari",
+    "acik-veri",
+    "open-data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Barış Demircan",
+      "role": "author",
+      "organization": "SoUs Agency",
+      "path": "https://sous.agency/hakkimizda#kurucu"
+    },
+    {
+      "title": "SoUs Agency Araştırma Birimi",
+      "role": "publisher",
+      "organization": "SoUs Agency (Ataşehir, İstanbul)",
+      "path": "https://sous.agency"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "turkiye-dijital-pazarlama-2026-ozet-veri",
+      "title": "2026 Türkiye Dijital Pazarlama Arama Kohortu ve Fiyat Şeffaflığı Özet Tablosu",
+      "path": "data/turkiye-dijital-pazarlama-2026-ozet-veri.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "bolum",
+            "type": "string",
+            "description": "Analiz bölümü (Genel Özet, Disiplin Kümesi, Zorluk Dağılımı, Fiyat Şeffaflığı Kümesi, İlk 15 Ticari Sorgu)"
+          },
+          {
+            "name": "metrik_veya_sorgu",
+            "type": "string",
+            "description": "Ölçülen metrik başlığı, disiplin kümesi veya tekil Türkçe arama sorgusu"
+          },
+          {
+            "name": "deger",
+            "type": "integer",
+            "description": "Sayısal değer (aylık tahmini arama hacmi, sorgu sayısı veya incelenen ajans adedi)"
+          },
+          {
+            "name": "birim",
+            "type": "string",
+            "description": "Değer birimi (aylık arama tahmini, sorgu, ajans / 6)"
+          },
+          {
+            "name": "ek_bilgi",
+            "type": "string",
+            "description": "Pay yüzdesi, ortalama KD, sıra bilgisi veya SoUs açık referans karşılığı"
+          },
+          {
+            "name": "veri_kaynagi",
+            "type": "string",
+            "description": "Birincil ölçüm kaynağı"
+          },
+          {
+            "name": "olcum_tarihi",
+            "type": "string",
+            "description": "Veri kesiti tarihi (ISO 8601 YYYY-MM-DD veya YYYY-MM)"
+          },
+          {
+            "name": "kaynak_url",
+            "type": "string",
+            "format": "uri",
+            "description": "İlgili kanonik analiz veya uzmanlık merkezi bağlantısı"
+          }
+        ]
+      }
+    }
+  ]
+}
