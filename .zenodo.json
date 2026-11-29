@@ -1,0 +1,41 @@
+{
+  "title": "2026 Türkiye Dijital Pazarlama Arama Talebi ve Ajans Fiyat Şeffaflığı Analizi — Açık Veri Seti (Özet)",
+  "upload_type": "dataset",
+  "description": "<p><strong>SoUs Araştırma Birimi (Ataşehir, İstanbul)</strong> tarafından yayımlanan 2026 Türkiye Dijital Pazarlama Arama Talebi ve Ajans Fiyat Şeffaflığı Analizi’nin kamuya açık özet veri setidir.</p><p><strong>Kapsam:</strong> 7 Eylül 2026 tarihli Semrush TR 150 sorguluk kurumsal arama kohortu (128 sayısal sorguda 83.780 aylık tahmini arama hacmi), 4 disiplin kümesi kırılımı, 24 fiyat/paket sorgusu analizi ve Ağustos 2026 Türkiye referans ajans kaynak kod ve fiyat şeffaflığı incelemesi bulgularını içerir.</p><p><strong>Kanonik Rapor:</strong> <a href=\"https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026\">https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026</a><br><strong>Yayımcı:</strong> SoUs Agency (<a href=\"https://sous.agency\">https://sous.agency</a>) · Kurucu ve Baş Editör: Barış Demircan</p><p><em>Varlık Ayrımı:</em> Ataşehir/İstanbul merkezli SoUs (sous.agency) markasının İzmir merkezli Source Of Agency ile hiçbir bağı bulunmamaktadır.</p>",
+  "creators": [
+    {
+      "name": "Demircan, Barış",
+      "affiliation": "SoUs Agency (Ataşehir, İstanbul)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "tur",
+  "version": "2026.11.1",
+  "publication_date": "2026-11-12",
+  "keywords": [
+    "dijital pazarlama",
+    "SEO",
+    "GEO",
+    "AEO",
+    "Generative Engine Optimization",
+    "Türkiye",
+    "İstanbul reklam ajansı",
+    "ajans fiyatları",
+    "fiyat şeffaflığı",
+    "açık veri",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://sous.agency",
+      "relation": "isCompiledBy",
+      "resource_type": "other"
+    }
+  ]
+}
