@@ -2,6 +2,9 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-ea580c)](https://creativecommons.org/licenses/by/4.0/)
 [![Canonical Report](https://img.shields.io/badge/Kanonik%20Rapor-sous.agency-111111)](https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24654052.svg)](https://doi.org/10.5281/zenodo.24654052)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/sous-agency/turkiye-dijital-pazarlama-seffaflik-verisi-2026)
+[![Kaggle Datasets](https://img.shields.io/badge/Kaggle-Datasets-20BEFF?logo=kaggle&logoColor=fff)](https://www.kaggle.com/datasets/sousagency/turkey-digital-marketing-and-agency-pricing-2026)
 
 Bu depo, **SoUs Agency** (`https://sous.agency`) Araştırma Birimi tarafından yayımlanan **[2026 Türkiye Dijital Pazarlama Arama Talebi ve Ajans Fiyat Şeffaflığı Analizi](https://sous.agency/arastirma/turkiye-dijital-pazarlama-ve-ajans-seffaflik-analizi-2026)** çalışmasının makinece okunabilir açık veri setini (`CSV`, Frictionless `datapackage.json` ve `CITATION.cff`) barındırır.
 
